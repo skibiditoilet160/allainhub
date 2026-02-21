@@ -1,0 +1,6 @@
+getgenv().ScriptTitle = "allain hub"
+getgenv().ScriptSubTitle = "no key version"
+getgenv().ScriptImage = "https://i.ibb.co/8WzB0SL/Chat-GPT-Image-19-30-03-21-thg-2-2026.png"
+getgenv().ScriptAuthorName = "võ minh khải"
+getgenv().ScriptAuthorSubTitle = "not have sever discord now"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hoannhatz/Script/refs/heads/main/EZScript.lua"))()
